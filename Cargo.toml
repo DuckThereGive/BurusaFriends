@@ -1,0 +1,4 @@
+[workspace]
+members = ["crates/burusa_core", "crates/cidade_dorme", "crates/burusa_hub"]
+default-members = ["crates/burusa_hub"]
+resolver = "2"

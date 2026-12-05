@@ -1,0 +1,9 @@
+[package]
+name = "burusa_hub"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+eframe = "=0.31.1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+burusa_core = { path = "../burusa_core" }
+cidade_dorme = { path = "../cidade_dorme" }
